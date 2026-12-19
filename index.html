@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentic AI | Brunda Addagalla</title>
+
+<style>
+:root {
+    --bg: #071711;
+    --panel: #0d241a;
+    --panel2: #123324;
+    --text: #e8f5ec;
+    --muted: #a5b8aa;
+    --accent: #10b981;
+    --accent2: #34d399;
+    --line: rgba(167,243,208,.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 24px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 75px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--accent2);
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--accent2);
+}
+
+.heading {
+    margin-bottom: 40px;
+}
+
+.tag {
+    color: var(--accent);
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(36px, 6vw, 55px);
+    margin-bottom: 16px;
+}
+
+.heading p {
+    color: var(--muted);
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 25px;
+    transition: .25s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    background: var(--panel2);
+}
+
+.number {
+    color: var(--accent);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 72px;
+}
+
+.links {
+    display: flex;
+    gap: 18px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+
+.links a {
+    color: var(--accent2);
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 80px;
+    padding-top: 25px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+}
+
+@media(max-width: 600px) {
+    .container {
+        padding: 30px 18px;
+    }
+
+    nav {
+        margin-bottom: 55px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <nav>
+        <div class="logo">Brunda.</div>
+        <a href="index.html">← Back to Portfolio</a>
+    </nav>
+
+    <section class="heading">
+        <div class="tag">Learning · Building · Experimenting</div>
+        <h1>Agentic <span style="color:#10b981;">AI</span></h1>
+        <p>
+            A collection of assignments and practical implementations
+            exploring AI agents, LLMs, automation and intelligent systems.
+        </p>
+    </section>
+
+    <section class="grid">
+
+        <!-- Assignment 01 -->
+        <div class="card">
+            <div class="number">ASSIGNMENT 01</div>
+            <h2>Basic Chatbot</h2>
+            <p>
+                A locally hosted AI chatbot built using Streamlit,
+                LangChain and Ollama, powered by the Llama 3.2 (3B) model.
+            </p>
+
+            <div class="links">
+                <a href="https://github.com/brundaaddagalla-source/basic-chatbot"
+                   target="_blank">GitHub ↗</a>
+
+                <!-- Add live demo URL when available -->
+                <!-- <a href="YOUR_LIVE_URL" target="_blank">Live Demo ↗</a> -->
+            </div>
+        </div>
+
+        <!-- Assignment 02 -->
+        <div class="card">
+            <div class="number">ASSIGNMENT 02</div>
+            <h2>Coming Soon</h2>
+            <p>
+                More Agentic AI work and implementations will be
+                added here.
+            </p>
+        </div>
+
+        <!-- Assignment 03 -->
+        <div class="card">
+            <div class="number">ASSIGNMENT 03</div>
+            <h2>Coming Soon</h2>
+            <p>
+                Explore upcoming experiments and practical AI projects.
+            </p>
+        </div>
+
+        <!-- Assignment 04 -->
+        <div class="card">
+            <div class="number">ASSIGNMENT 04</div>
+            <h2>Coming Soon</h2>
+            <p>
+                New assignments and implementations will appear here.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Brunda Addagalla · Agentic AI
+    </footer>
+
+</div>
+
+</body>
+</html>
